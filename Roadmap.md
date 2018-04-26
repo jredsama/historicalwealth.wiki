@@ -1,10 +1,10 @@
 Welcome to the historicalwealth wiki!
 
-Step 1: Learn how to mainpulate Coinmarketcap API for realtime cryptocurrency price data
+Step 1: Learn how to manipulate Coinmarketcap API for realtime cryptocurrency price data
 
 Step 2: Create "simple" calculator to convert USD to crypto equivalent
 
-Step 3: Create a webscraper for Wikipedia to grab historical figures, starting with https://en.wikipedia.org/wiki/List_of_wealthiest_historical_figures
+Step 3: Create a web scraper for Wikipedia to grab historical figures, starting with: https://en.wikipedia.org/wiki/List_of_wealthiest_historical_figures
 
 Step 4: Create logic to adjust inflation adjustment (Wikipedia data is accurate to 2010, but I'm aiming for as current as possible)
 
